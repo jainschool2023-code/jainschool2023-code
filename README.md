@@ -19,6 +19,7 @@
 [![공식 홈페이지](https://img.shields.io/badge/Homepage-jain--school.com-0f1a2e?style=for-the-badge&logo=googlechrome&logoColor=e2cfa0)](https://jain-school.com)
 [![라이브클래스](https://img.shields.io/badge/LiveKlass-VOD%20%ED%81%B4%EB%9E%98%EC%8A%A4-1b2a4a?style=for-the-badge&logo=bookstack&logoColor=e2cfa0)](https://jainschool.liveklass.com)
 [![유튜브](https://img.shields.io/badge/YouTube-%40jainschool-c4a05a?style=for-the-badge&logo=youtube&logoColor=0f1a2e)](https://www.youtube.com/@jainschool)
+[![인스타그램](https://img.shields.io/badge/Instagram-%40ja__in__school-c4a05a?style=for-the-badge&logo=instagram&logoColor=0f1a2e)](https://www.instagram.com/ja_in_school/)
 [![네이버 블로그](https://img.shields.io/badge/Naver%20Blog-jainschool-1b2a4a?style=for-the-badge&logo=naver&logoColor=e2cfa0)](https://blog.naver.com/jainschool)
 [![카카오톡 상담](https://img.shields.io/badge/KakaoTalk-1%3A1%20%EC%83%81%EB%8B%B4-fee500?style=for-the-badge&logo=kakaotalk&logoColor=191919)](https://pf.kakao.com/_dPBlG)
 
@@ -41,6 +42,7 @@
 - **공식 홈페이지**: [jain-school.com](https://jain-school.com)
 - **라이브클래스**: [jainschool.liveklass.com](https://jainschool.liveklass.com)
 - **유튜브**: [youtube.com/@jainschool](https://www.youtube.com/@jainschool)
+- **인스타그램**: [instagram.com/ja_in_school](https://www.instagram.com/ja_in_school/)
 - **네이버 블로그**: [blog.naver.com/jainschool](https://blog.naver.com/jainschool)
 - **카카오톡 문의**: [pf.kakao.com/_dPBlG](https://pf.kakao.com/_dPBlG)
 
